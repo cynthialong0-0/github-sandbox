@@ -1,0 +1,1 @@
+triggers: [NEW_PR, MENTION]
